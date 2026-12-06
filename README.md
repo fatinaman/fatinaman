@@ -16,7 +16,7 @@ Java, Python, C/C++, TypeScript, SQL, Git, Docker.
 
 ### What I'm doing now (as of December 2026)
 
-- **BSc thesis: Dishari.** My undergraduate thesis project at BRAC University.
+- **BSc thesis (ongoing, team of four, supervised): Synthetic Supervised Temporal Localization of Physics Violations in AI-Generated Video.** We generate paired physics-compliant and physics-violating clips with PyBullet (shadow/lighting, rigid-body and causality violations, with frame-level labels), then train lightweight heads on frozen video backbones (V-JEPA 2, VideoMAE2, VideoMAE-Large) to find when in a video a violation happens. In the thesis draft, VideoMAE2 features gave the best ROC-AUC (0.893, MLP head). Next: calibration, thresholds, and stitching segment predictions into continuous intervals. Code: [physgen](https://github.com/xDhruboVai/physgen) (teammate's repo, public).
 - **[BanglaKnight](https://banglaknight.github.io/) shared task (team chainsawmen, with a teammate).** BLP-2027 Shared Task 1: classifying the risk of Bangla prompts (safe, offensive, harmful, severe) across Bangla script, romanized and code-mixed text. Best dev-leaderboard Defense Score so far: 0.7799 (6 Dec 2026). The test phase runs 8-24 Jan 2027.
 - Learning NLP basics and C++ memory management. I'll link my ML projects here when they're public.
 
