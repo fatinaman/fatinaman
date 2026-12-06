@@ -14,9 +14,11 @@ CSE student at BRAC University (graduating 2027). I build backend and full-stack
 
 Java, Python, C/C++, TypeScript, SQL, Git, Docker.
 
-### Right now (as of December 2026)
+### What I'm doing now (as of December 2026)
 
-Learning NLP basics and C++ memory management, and working on ML projects. I'll link them here when they're public.
+- **BSc thesis: Dishari.** My undergraduate thesis project at BRAC University.
+- **[BanglaKnight](https://banglaknight.github.io/) shared task (team chainsawmen, with a teammate).** BLP-2027 Shared Task 1: classifying the risk of Bangla prompts (safe, offensive, harmful, severe) across Bangla script, romanized and code-mixed text. Best dev-leaderboard Defense Score so far: 0.7799 (6 Dec 2026). The test phase runs 8-24 Jan 2027.
+- Learning NLP basics and C++ memory management. I'll link my ML projects here when they're public.
 
 ### Not on this page
 
