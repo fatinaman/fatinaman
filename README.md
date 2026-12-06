@@ -1,32 +1,23 @@
-<div align="center">
-
 ## Fatin Aman
-**CSE @ BRAC University '27 · Backend & Systems**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-D9480F?style=for-the-badge)](https://linkedin.com/in/fatin-aman-26b091421)
+CSE student at BRAC University (graduating 2027). I build backend and full-stack systems, and I'm building toward machine learning and data science. I'm looking for ML/data science internships.
 
----
+[LinkedIn](https://linkedin.com/in/fatin-aman-26b091421)
 
-### Tools
-![C++](https://img.shields.io/badge/C%2B%2B-D9480F?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-E8590C?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-F76707?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-FD7E14?style=for-the-badge)
-![Git](https://img.shields.io/badge/Git-E8590C?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-D9480F?style=for-the-badge&logo=docker&logoColor=white)
+### Start here
 
----
+- **[QueryLens](https://github.com/fatinaman/QueryLens)**: paste PostgreSQL `CREATE TABLE` statements, get an interactive ER diagram. Java/Spring Boot API, React front end, CI, deployed. This is my most complete project.
+- **[PhySynth](https://github.com/fatinaman/PhySynth)**: Electron desktop app that drives Blender to produce paired, annotated synthetic physics-video datasets. Work in progress, no release yet.
+- **[shongeachi](https://github.com/fatinaman/shongeachi)**: care coordination prototype for parents in Dhaka, web app with backend, English and Bangla.
 
-### Projects
+### Stack
 
-| Project | What it does | Stack |
-|---|---|---|
-| [QueryLens](https://github.com/fatinaman/QueryLens) | PostgreSQL schemas to interactive ER diagrams | Java, Spring Boot, React |
-| [PhySynth](https://github.com/fatinaman/PhySynth) | Annotated synthetic physics-video datasets | TypeScript, Blender |
+Java, Python, C/C++, TypeScript, SQL, Git, Docker.
 
----
+### Right now (as of December 2026)
 
-### Currently learning
-Systems fundamentals, C++ memory management, and NLP basics.
+Learning NLP basics and C++ memory management, and working on ML projects. I'll link them here when they're public.
 
-</div>
+### Not on this page
+
+Practice repos (NeetCode solutions, small C exercises) are public but are not showcase work.
